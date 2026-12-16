@@ -5,8 +5,9 @@
 - 글꼴: Jua, Gaegu, Noto Sans KR — Google Fonts, SIL Open Font License 1.1
 - 그림(산타, 루돌프, 뽑기 기계, 랜드마크, 입장 배경): Figma AI로 이 프로젝트를 위해 만든 이미지
 - 화면 디자인, 기본 얼굴, 열린 캡슐, 눈: Figma에서 만듦
-- 서울 지도(구 경계·한강, `assets/map/seoul-*.svg`, `river*.svg`): 경계 데이터의 원본과 라이선스는 아직 확인하지 못함
-- 아이콘(`assets/icons`): Figma 파일에서 내보냄. 원본 아이콘 세트는 아직 확인하지 못함
+- 서울 지도 구 경계(`assets/map/seoul-*.svg`): [southkorea/seoul-maps](https://github.com/southkorea/seoul-maps)(Lucy Park, 원자료 통계청·도로명주소)의 GeoJSON을 바탕으로 SVG로 바꿔 그림. Apache License 2.0, 전문은 `assets/map/LICENSE-APACHE-2.0.txt`
+- 한강(`assets/map/river*.svg`): 대략의 모양으로 직접 그림
+- 아이콘(`assets/icons`): 이 프로젝트를 위해 Figma에서 직접 그린 SVG
 
 ## 예시 사진 (`assets/photos`, Wikimedia Commons, 900px WebP로 줄임)
 
