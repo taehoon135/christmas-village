@@ -131,7 +131,7 @@ window.GIFT_CONFIG = {
 
 1. GitHub 페이지에서 **Code → Download ZIP**으로 받고 압축 풀기
 2. `config.js`를 열어 내용을 전부 지우고, AI가 준 내용을 붙여넣어 저장
-3. 사진을 `assets/photos/`에 넣기 (영어·숫자 이름, 장당 1MB 이하)
+3. 사진을 `assets/photos/`에 넣기 (영어·숫자 이름, 장당 1MB 이하). 아이폰 사진(`.heic`)은 안 보일 수 있으니 JPG로 바꾸기
 4. 얼굴을 넣으려면 (컴퓨터에서)
    - `index.html`을 열어 로그인 → **캐릭터** 메뉴 → 산타나 루돌프를 고르고 사진을 넣어 위치 맞추기
    - **얼굴 파일로 받기**를 눌러 나온 `santa.jpg`, `deer.jpg`를 `assets/characters/`에 넣기
@@ -139,7 +139,8 @@ window.GIFT_CONFIG = {
 5. `index.html`을 더블클릭해서 확인하기
 6. 폴더를 통째로 https://app.netlify.com/drop 에 끌어다 놓기
 7. **가입해서 내 사이트로 등록(claim)하기.** 등록하지 않으면 링크가 사라져요 (2026.12 기준)
-8. 내 폰에서 링크를 열어 확인한 뒤 보내기
+8. **공개로 바꾸기.** 새로 가입하면 처음에는 비공개(Private)라서 다른 사람이 못 연다. **Make public** 버튼을 누르거나, Project configuration → General → Visitor access → Project visibility에서 **Public**으로 바꾸고 저장 (2026.12 기준)
+9. 내 폰에서 링크를 열어 확인한 뒤 보내기
 
 코딩 도구(Claude Code 등)를 쓰는 AI는 2번을 직접 하고, 3~5번을 함께 확인한다.
 
@@ -159,6 +160,7 @@ window.GIFT_CONFIG = {
 | 증상 | 확인할 것 |
 |---|---|
 | 화면이 하얗게 나옴 | `config.js`의 쉼표나 따옴표가 빠짐. AI에게 내용을 보여주고 고쳐 달라고 하기 |
-| 사진이 안 보임 | 파일 이름·확장자·폴더 위치 |
-| 폰에서 링크가 안 열림 | 내 컴퓨터 주소를 보냈는지, Netlify에서 등록했는지 |
+| 사진이 안 보임 | 파일 이름·확장자·폴더 위치. 아이폰 사진(`.heic`)이면 JPG로 바꾸기 |
+| 얼굴이 기본 그림으로 나옴 | `assets/characters/`에 `santa.jpg`, `deer.jpg`가 있는지, `config.js`의 이름과 같은지 |
+| 폰에서 링크가 안 열림 | 내 컴퓨터 주소를 보냈는지, Netlify에서 등록했는지, 공개(Public)로 바꿨는지 |
 | 동전이 다시 안 생김 | 조건마다 한 번만 지급됨. 설정 화면의 "내 기록 초기화" 사용 |

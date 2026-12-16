@@ -20,6 +20,7 @@ const Character = (() => {
     return `<span class="char char-${kind}">
       <img class="char-body" src="assets/ui/${kind}.png" alt="${NAMES[kind]}">
       <img class="char-face${f.photo ? " is-photo" : ""}" src="${esc(f.src)}" alt=""
+        onerror="this.onerror=null;this.src='assets/ui/face-${kind}.svg';this.classList.remove('is-photo')"
         style="left:${l}%;top:${t}%;width:${w}%;height:${h}%">
     </span>`;
   }
