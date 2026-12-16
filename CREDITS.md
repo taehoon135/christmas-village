@@ -3,7 +3,10 @@
 사용한 이미지·폰트·소리의 출처와 라이선스를 여기에 기록합니다.
 
 - 글꼴: Jua, Gaegu, Noto Sans KR — Google Fonts, SIL Open Font License 1.1
-- 그림: Figma "Christmas-Gift-Web" v5 겨울 밤 (`assets/ui`, `assets/map`, `assets/gacha`, `assets/icons`) — 일부 AI 생성 그림. 공개 전 출처 확인 필요
+- 그림(산타, 루돌프, 뽑기 기계, 랜드마크, 입장 배경): Figma AI로 이 프로젝트를 위해 만든 이미지
+- 화면 디자인, 기본 얼굴, 열린 캡슐, 눈: Figma에서 만듦
+- 서울 지도(구 경계·한강, `assets/map/seoul-*.svg`, `river*.svg`): 경계 데이터의 원본과 라이선스는 아직 확인하지 못함
+- 아이콘(`assets/icons`): Figma 파일에서 내보냄. 원본 아이콘 세트는 아직 확인하지 못함
 
 ## 예시 사진 (`assets/photos`, Wikimedia Commons, 900px WebP로 줄임)
 

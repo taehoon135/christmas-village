@@ -36,7 +36,7 @@
 5. 앞으로 같이 가고 싶은 곳도 지도에 넣을까요? (장소는 4번과 합쳐 최대 6곳)
 6. ★ 뽑기 상품은 무엇으로 할까요? (기본 5개, 1~10개 가능)
 7. ★ 뽑기는 몇 번 하게 할까요? → 아래 [뽑기 횟수 정하기]를 보고 추천
-8. 산타와 루돌프에 얼굴을 넣을까요? (넣으면 파일 이름)
+8. 산타와 루돌프에 얼굴을 넣을까요? → 넣으면 `santa.jpg`, `deer.jpg`로 적고, 만드는 방법은 [완성하는 순서] 4번
 9. 배경음악을 켤까요? → `music: true`(기본 곡 Jingle Bells), 내 음악은 파일 이름(`assets/sound/`에 mp3), 끄려면 `false`
 
 ---
@@ -132,7 +132,10 @@ window.GIFT_CONFIG = {
 1. GitHub 페이지에서 **Code → Download ZIP**으로 받고 압축 풀기
 2. `config.js`를 열어 내용을 전부 지우고, AI가 준 내용을 붙여넣어 저장
 3. 사진을 `assets/photos/`에 넣기 (영어·숫자 이름, 장당 1MB 이하)
-4. 얼굴을 넣으려면 얼굴이 가운데 꽉 차게 자른 사진을 `santa.png`, `deer.png`로 저장해 `assets/characters/`에 넣고 `config.js`의 `characters`에 이름 적기
+4. 얼굴을 넣으려면 (컴퓨터에서)
+   - `index.html`을 열어 로그인 → **캐릭터** 메뉴 → 산타나 루돌프를 고르고 사진을 넣어 위치 맞추기
+   - **얼굴 파일로 받기**를 눌러 나온 `santa.jpg`, `deer.jpg`를 `assets/characters/`에 넣기
+   - `config.js`에 `characters: { santa: "santa.jpg", deer: "deer.jpg" }`로 적기. **이걸 해야 받는 사람에게도 얼굴이 보임** (앱의 "저장하기"는 내 기기에만 저장)
 5. `index.html`을 더블클릭해서 확인하기
 6. 폴더를 통째로 https://app.netlify.com/drop 에 끌어다 놓기
 7. **가입해서 내 사이트로 등록(claim)하기.** 등록하지 않으면 링크가 사라져요 (2026.12 기준)

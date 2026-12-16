@@ -66,6 +66,8 @@ const Character = (() => {
               <div class="slider-row"><label for="s-${k}">${label}</label><b data-out="${k}">${fmt(v[k])}</b></div>
               <input id="s-${k}" type="range" min="${min}" max="${max}" value="${v[k]}" data-k="${k}"${img ? "" : " disabled"}>
             </div>`).join("")}
+          ${pending || Store.get().faces[sel] ? `<a class="face-file" download="${sel}.jpg" href="${pending || Store.get().faces[sel]}">
+            얼굴 파일로 받기 (${sel}.jpg)<small>선물을 만드는 사람용 · assets/characters/ 에 넣어요</small></a>` : ""}
         </section>
         <div class="face-actions">
           <button class="btn btn-primary" data-act="save"${pending ? "" : " disabled"}>저장하기</button>
@@ -156,6 +158,7 @@ const Character = (() => {
         f.classList.add("is-photo");
       });
       root.querySelector(".pick img").src = pending;
+      root.querySelector(".face-file").href = pending;
     }
 
     paint();

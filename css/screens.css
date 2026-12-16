@@ -247,6 +247,11 @@
   background: var(--night); color: var(--cream); font-size: 12px; white-space: nowrap;
 }
 /* 하단 바 바로 위에 붙어서 항상 보임 */
+.face-file {
+  display: flex; flex-direction: column; justify-content: center; min-height: 48px;
+  color: var(--cream); font-size: 14px; font-weight: 700; text-underline-offset: 3px;
+}
+.face-file small { color: var(--muted); font-size: 12px; font-weight: 400; }
 .face-actions {
   position: sticky !important; bottom: calc(var(--nav-h) + env(safe-area-inset-bottom)); z-index: 4 !important;
   display: grid; grid-template-columns: 220fr 130fr; gap: 8px; margin-top: 4px; padding: 8px 16px;
