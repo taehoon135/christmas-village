@@ -1,0 +1,148 @@
+/* 색, 폰트, 공통 요소(헤더·하단 바·버튼) — Figma "v5 겨울 밤" 기준 */
+:root {
+  --night: #1f2742;      /* 배경 */
+  --navy: #2b3660;       /* 카드·헤더·하단 바 */
+  --navy-2: #39456e;     /* 선, 올라온 면 */
+  --cream: #fff8ec;
+  --cream-line: #e9dcc7;
+  --ink: #241f3a;
+  --ink-soft: #5c5670;
+  --muted: #c7cbe0;
+  --dim: #8e94b5;
+  --butter: #f6d57a;     /* 노란빛: 불 켜진 장소·중요 버튼에만 */
+  --pink: #d0606e;
+  --mint: #9fd8c6;
+  --line: #2b2440;       /* 외곽선 */
+  --app-w: 430px;
+  --nav-h: 74px;
+  --title: "Jua", "Noto Sans KR", sans-serif;
+  --body: "Noto Sans KR", -apple-system, "Apple SD Gothic Neo", sans-serif;
+  --hand: "Gaegu", "Jua", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: #161c31;
+  color: var(--cream);
+  font-family: var(--body);
+  -webkit-tap-highlight-color: transparent;
+}
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; border: 0; background: none; padding: 0; }
+img { display: block; max-width: 100%; }
+h1, h2, h3, p { margin: 0; font-weight: inherit; }
+
+#app {
+  position: relative;
+  max-width: var(--app-w);
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0 auto;
+  background: var(--night);
+  overflow-x: hidden;
+  overflow-x: clip; /* hidden이면 sticky(헤더·저장 버튼)가 붙지 않음 */
+}
+.screen { min-height: 100vh; min-height: 100dvh; }
+.has-nav .screen { padding-bottom: calc(var(--nav-h) + 16px + env(safe-area-inset-bottom)); }
+.screen > *:not(.login-art) { position: relative; z-index: 2; }
+
+/* 눈 내림 — Figma 눈 층(390×1688)을 계속 내려보냄 */
+.snow {
+  position: fixed; top: 0; bottom: 0; left: 50%;
+  width: min(100%, var(--app-w)); transform: translateX(-50%);
+  background: url(../assets/ui/snow-layer.svg) 0 0 / 390px 1688px repeat;
+  pointer-events: none; z-index: 1;
+  animation: snow 40s linear infinite;
+}
+@keyframes snow { to { background-position: 0 1688px; } }
+.no-snow .snow { display: none; }
+
+.icon { width: 20px; height: 20px; flex: none; }
+
+/* 헤더 */
+.header {
+  position: sticky !important; top: 0; z-index: 5 !important;
+  height: 62px; padding: 0 16px;
+  display: flex; align-items: center; justify-content: space-between;
+  background: var(--navy); border-bottom: 1px solid var(--navy-2);
+}
+.brand { display: flex; align-items: center; gap: 8px; font-family: var(--title); font-size: 21px; }
+.brand-logo { width: 36px; height: 36px; border-radius: 12px; background: var(--butter); display: grid; place-items: center; }
+.brand-logo .icon { width: 21px; height: 21px; }
+.coin-chip {
+  display: flex; align-items: center; gap: 6px; min-height: 34px; padding: 0 10px;
+  border-radius: 99px; background: #f8ecd7; border: 1px solid #e7d5b8;
+  color: #654439; font-weight: 700; font-size: 14px;
+}
+.coin-chip .icon { width: 16px; height: 16px; }
+
+/* 하단 바 */
+.nav {
+  position: fixed !important; z-index: 5 !important; bottom: 0; left: 50%; transform: translateX(-50%);
+  width: min(100%, var(--app-w)); height: calc(var(--nav-h) + env(safe-area-inset-bottom));
+  padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+  display: flex; gap: 4px;
+  background: var(--navy); border-top: 1px solid var(--navy-2);
+}
+.tab {
+  flex: 1; min-width: 48px; border-radius: 12px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  color: var(--muted); font-size: 13px; font-weight: 500;
+}
+.tab-pill { position: relative; width: 48px; height: 28px; border-radius: 14px; display: grid; place-items: center; }
+.tab.is-on { color: var(--butter); font-weight: 700; }
+.tab.is-on .tab-pill { background: var(--navy-2); }
+.tab-count {
+  position: absolute; top: -4px; right: 2px; min-width: 18px; height: 18px; padding: 0 5px;
+  border-radius: 9px; background: var(--pink); color: #fff; font-size: 11px; font-weight: 700; line-height: 18px;
+}
+
+/* 버튼 */
+.btn {
+  min-height: 48px; padding: 12px 20px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  font-size: 15px; font-weight: 700; width: 100%;
+}
+.btn-primary { background: var(--butter); color: var(--ink); }
+.btn-secondary { background: var(--navy); border: 1px solid var(--navy-2); color: var(--cream); }
+.btn-arrow { justify-content: space-between; }
+.btn-arrow .icon { width: 17px; height: 17px; }
+.btn:disabled { background: var(--navy-2); color: var(--dim); cursor: default; }
+.btn-close {
+  width: 48px; height: 48px; flex: none; border-radius: 12px;
+  background: var(--navy); border: 1px solid var(--navy-2); display: grid; place-items: center;
+}
+
+.chip {
+  display: inline-flex; align-items: center; padding: 5px 12px; border-radius: 99px;
+  font-size: 13px; font-weight: 700; background: var(--navy-2); color: var(--cream); white-space: nowrap;
+}
+.chip-butter { color: var(--butter); }
+.chip-mint { background: var(--mint); color: var(--ink); }
+
+.eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .17em; color: var(--butter); }
+.page-title { font-family: var(--title); font-size: 30px; margin-top: 4px; }
+.page-head { padding: 18px 20px 6px; }
+.page-head p { margin-top: 6px; font-size: 14px; color: var(--muted); }
+
+.card { background: var(--navy); border: 1px solid var(--navy-2); border-radius: 20px; }
+.card-title { display: flex; align-items: center; gap: 6px; font-family: var(--title); font-size: 19px; }
+
+/* 알림 */
+.toast {
+  position: fixed; z-index: 50; top: 76px; left: 50%; transform: translateX(-50%);
+  max-width: calc(min(100%, var(--app-w)) - 32px);
+  padding: 12px 18px; border-radius: 16px; background: var(--cream); color: var(--ink);
+  font-weight: 700; font-size: 14px; box-shadow: 0 6px 20px rgba(0,0,0,.3);
+  animation: toast 2.6s ease forwards;
+}
+@keyframes toast { 0% { opacity: 0; transform: translate(-50%, -8px); } 10%, 85% { opacity: 1; transform: translate(-50%, 0); } 100% { opacity: 0; } }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+:focus-visible { outline: 3px solid var(--butter); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .snow { animation: none; }
+  .toast { animation-duration: 3s; }
+}

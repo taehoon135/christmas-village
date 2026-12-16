@@ -1,0 +1,18 @@
+.env
+.DS_Store
+assets/characters/*
+!assets/characters/.gitkeep
+assets/photos/private/
+PLAN.md
+
+# 릴스 제작 파일 (웹사이트와 상관없음)
+*편_*
+*편 *
+*릴스*
+*자막*
+*대본*
+*캡션*
+*기획안*
+*.srt
+*.mp4
+*.mov

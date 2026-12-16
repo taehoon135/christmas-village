@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#2b3660">
+  <title>크리스마스 마을</title>
+  <!-- 글꼴: 인터넷이 없으면 기본 글꼴로 보임 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Gaegu:wght@700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/screens.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <div id="app"></div>
+
+  <!-- 순서 중요: config → store → 화면들 → app (module/fetch 금지) -->
+  <script src="config.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/snow.js"></script>
+  <script src="js/character.js"></script>
+  <script src="js/login.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/place.js"></script>
+  <script src="js/gacha.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
